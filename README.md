@@ -4,8 +4,6 @@
 
 For my final project, I built a 3D desk scene in C++ and OpenGL. It recreates a desk from a photo I took: a coffee mug, a Rubik's Cube, a pencil and a desk lamp on a wooden desk. You can fly around the scene with the keyboard and mouse, and switch between a 3D perspective view and a flat orthographic view.
 
-![The 3D desk scene](scene_screenshot.png)
-
 ### What's in this repository
 
 - **CS330_3D_Scene.zip**: the Visual Studio project with the C++ source code, shaders, textures and the EXE
